@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:29:17.943Z",
+  "updatedAt": "2026-12-25T22:47:38.187Z",
   "accounts": {
     "bluesky": "https://bsky.app/profile/jrucs.com",
     "discord": "https://discord.gg/xwg8sKE8MU",
@@ -10,6 +10,19 @@
     "youtube": "https://www.youtube.com/@jrucs"
   },
   "posts": {
+    "261225 - JRUCS Hellas — 150-Card Classical Greece Set": {
+      "slug": "261225-jrucs-hellas-150-card-classical-greece-set",
+      "url": "https://jrucs.com/feed/261225-jrucs-hellas-150-card-classical-greece-set",
+      "platforms": {
+        "facebook": null,
+        "reddit": null,
+        "bluesky": null,
+        "discord": null,
+        "pinterest": null,
+        "itchio": null,
+        "youtube": null
+      }
+    },
     "261224 - Playtesting and Thicker Card Stock": {
       "slug": "261224-playtesting-and-thicker-card-stock",
       "url": "https://jrucs.com/feed/261224-playtesting-and-thicker-card-stock",
